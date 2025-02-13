@@ -3,26 +3,32 @@ With changing weather conditions, users often struggle to decide what to wear ba
 
 To solve this, we need to develop a Weather-Oriented Clothing Recommendation System 
 
-## Technologies you plan to use:
+## Minimum Viable Product:
+User should be able to Authenticate
+Upload image of clothing and classification into predefined categories
+Fetch the weather based on the user’s location
+Recommends clothing based on the weather and classification
 
-* **Machine Learning Models:**
-* **Support Vector Machines (SVM):** Used for multi-class classification to recognize clothing attributes.
-* **Latent SVM:** Used for clothing recommendation by learning dependencies between attributes and weather conditions.
-* **Deep Learning:**
-* **Convolutional Neural Networks (CNN):** Specifically, an AlexNet-based model fine-tuned on the Weather-to-Garment (WoG) dataset to extract features from clothing images.
-* **Fully Convolutional Network (FCN)**: Used for semantic segmentation to remove the influence of background in images.
-* **Computer Vision Techniques:**
-* **Human Body Detection:** Utilized for detecting and extracting clothing from images.
-* **Feature Extraction: **CNNs extract 4096-D feature vectors from images for clothing recommendation.
-* **Clothing Attribute Recognition:** Uses machine learning techniques to classify clothing based on attributes like color, pattern, material, etc.
-* **Dataset & Data Processing:**
-* **Weather-to-Garment (WoG) Dataset:** A custom dataset collected from microblogs, containing labeled clothing images tagged with weather categories.
-* **Attribute Annotation: **The dataset includes 11 attributes per image annotated by multiple evaluators.
-* **Weather Categorization:** Weather conditions are categorized based on the China Meteorological Administration's classification.
-* **Evaluation Metrics & Techniques:**
-* **Normalized Discounted Cumulative Gain (NDCG):** Used to evaluate the ranking performance of clothing recommendations.
-* **Cross-Validation (K-Fold):** Used for optimizing the SVM parameters.
-* Pairing Rules Mining: Uses co-occurrence statistics to determine dependencies between clothing attributes.
+## Personas:
+John - Interviewee:
+John is getting ready for a big interview. He wants to figure out an outfit for the big day, so he uses our application to get recommendations based on the occasion as well as the weather at his provided location. 
+Lily - Bridesmaid:
+Lily is attending a marriage as a bridesmaid and she needs help figuring out the outfit. The marriage is indoors and the weather is freezing cold outside but warm inside the location. She uses our application to get suggestions for outfit that could help her get dressed. 
+Tom - Teenager:
+Tom wants to go on their first date and they want to impress and not miss their chance at another date so they use the weather recommendation application, figures out an outfit for a summer-y day and feels confident with the app’s recommendation. 
+Marvin - Celebrity:
+Marvin is going to an award show and he wants to pair his tuxedo with a shirt but he doesn’t understand which colored shirt he should wear with the tuxedo. So Marvin goes to the application and uploads images of his shirts and tuxedo, to get recommendations. 
+Jessica - Busy Mom:
+Jessica is a busy mom with an infant and doesn’t have time to choose her outfit everyday. She uses our application to upload all the images of her clothes and gets quick outfit suggestions based on the weather outside.
+
+
+
+
+## Tech Stack:
+Firebase as a database
+React, Express, Node
+Google’s weather API
+
 
 ## Team Member Names:
 Shloka, Parth, Riya, Cristian
