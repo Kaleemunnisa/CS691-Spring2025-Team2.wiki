@@ -22,16 +22,8 @@ Jessica - Busy Mom:
 Jessica is a busy mom with an infant and doesn’t have time to choose her outfit everyday. She uses our application to upload all the images of her clothes and gets quick outfit suggestions based on the weather outside.
 
 
-
-
 ## Tech Stack:
 Firebase as a database
 React, Express, Node
 Google’s weather API
 
-
-## Team Member Names:
-Shloka, Parth, Riya, Cristian
-
-## Team Leader:
-Riya
